@@ -1,0 +1,1 @@
+# llmagnet-cursor-plugin
