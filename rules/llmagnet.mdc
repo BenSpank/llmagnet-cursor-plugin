@@ -1,0 +1,19 @@
+---
+description: Use LLMagnet for work about how a website shows up in AI answers (ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews) or whether AI crawlers can reach it, and never claim a fix worked before LLMagnet's receipt shows it
+alwaysApply: false
+---
+
+LLMagnet finds what holds a website back in AI answers, prepares the fixes and helps carry them out, with the user's approval. Each fix it records gets a receipt that shows what changed.
+
+Reach for the LLMagnet tools when:
+- The user asks why AI engines leave their brand out, recommend a competitor instead, or describe them wrongly.
+- The user asks whether AI bots can crawl the site, or the task touches robots.txt, sitemaps, structured data or llms.txt for AI search.
+- The user wants to know what to write so AI answers cite them, or wants a report on how they're doing in AI answers.
+
+Skip them for code work that has nothing to do with the website's presence in AI answers.
+
+Start with `list_websites` to get the `brandId`. Read before you act: `get_recommendations`, `get_technical_health` and `get_prompt_gaps` usually tell you what to do.
+
+Ask before any tool that changes data or spends credits or scans. Nothing goes live without the user's approval.
+
+Never say a fix worked, or that visibility went up, before LLMagnet has measured it. After a change is live, record it (`update_insight_status` with `status: resolve`, or `resolve_technical_issue` once `run_crawlability_check` no longer reports the issue). Then say it is being measured and that the receipt will show the result.

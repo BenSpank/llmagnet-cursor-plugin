@@ -1,0 +1,15 @@
+{
+  "name": "llmagnet",
+  "displayName": "LLMagnet",
+  "version": "1.0.0",
+  "description": "Find what holds your site back in AI answers, and let LLMagnet prepare the fixes and help carry them out from Cursor, with your approval. Works with any website platform.",
+  "author": {
+    "name": "LLMagnet",
+    "email": "hello@llmagnet.com"
+  },
+  "homepage": "https://llmagnet.com",
+  "repository": "https://github.com/BenSpank/llmagnet-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["geo", "ai-visibility", "seo", "ai-search", "site-audit", "mcp", "llmagnet"]
+}

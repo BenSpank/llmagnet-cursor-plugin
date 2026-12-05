@@ -1,0 +1,325 @@
+{
+  "$comment": "Tools of the LLMagnet MCP server (https://app.llmagnet.com/mcp). Read tools need read:* scopes; write:* tools appear only when the user allowed actions on the consent page. Regenerate from the LLMagnet repo; its test fails when this list drifts.",
+  "tools": [
+    {
+      "name": "add_competitor",
+      "scope": "write:competitors"
+    },
+    {
+      "name": "add_content_idea",
+      "scope": "write:content"
+    },
+    {
+      "name": "add_conversion_rule",
+      "scope": "write:traffic"
+    },
+    {
+      "name": "add_persona",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "add_product",
+      "scope": "write:products"
+    },
+    {
+      "name": "add_product_attribute",
+      "scope": "write:products"
+    },
+    {
+      "name": "add_prompts",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "add_topic",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "cancel_scan",
+      "scope": "write:scans"
+    },
+    {
+      "name": "confirm_setup_step",
+      "scope": "write:brand_brain"
+    },
+    {
+      "name": "create_content_automation",
+      "scope": "write:content"
+    },
+    {
+      "name": "create_conversation",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "create_report",
+      "scope": "write:reports"
+    },
+    {
+      "name": "create_task",
+      "scope": "write:recommendations"
+    },
+    {
+      "name": "discover_products",
+      "scope": "write:products"
+    },
+    {
+      "name": "discover_prompts",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "dismiss_competitor",
+      "scope": "write:competitors"
+    },
+    {
+      "name": "draft_persona_profile",
+      "scope": "read:journey"
+    },
+    {
+      "name": "generate_content_brief",
+      "scope": "write:recommendations"
+    },
+    {
+      "name": "get_ads_campaigns",
+      "scope": "read:ads"
+    },
+    {
+      "name": "get_ads_performance",
+      "scope": "read:ads"
+    },
+    {
+      "name": "get_ads_recommendations",
+      "scope": "read:ads"
+    },
+    {
+      "name": "get_alerts",
+      "scope": "read:visibility"
+    },
+    {
+      "name": "get_article",
+      "scope": "read:content"
+    },
+    {
+      "name": "get_brand_brain",
+      "scope": "read:brand_brain"
+    },
+    {
+      "name": "get_competitors",
+      "scope": "read:competitors"
+    },
+    {
+      "name": "get_content",
+      "scope": "read:content"
+    },
+    {
+      "name": "get_conversations",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "get_conversion_rules",
+      "scope": "read:traffic"
+    },
+    {
+      "name": "get_journey_scores",
+      "scope": "read:journey"
+    },
+    {
+      "name": "get_persona_visibility",
+      "scope": "read:journey"
+    },
+    {
+      "name": "get_products",
+      "scope": "read:products"
+    },
+    {
+      "name": "get_prompt_gaps",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "get_prompts_status",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "get_recommendations",
+      "scope": "read:recommendations"
+    },
+    {
+      "name": "get_scan_status",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "get_setup_status",
+      "scope": "read:visibility"
+    },
+    {
+      "name": "get_site_health",
+      "scope": "read:site_health"
+    },
+    {
+      "name": "get_sources",
+      "scope": "read:sources"
+    },
+    {
+      "name": "get_stage_drilldown",
+      "scope": "read:journey"
+    },
+    {
+      "name": "get_technical_health",
+      "scope": "read:site_health"
+    },
+    {
+      "name": "get_topics",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "get_traffic",
+      "scope": "read:traffic"
+    },
+    {
+      "name": "get_visibility",
+      "scope": "read:visibility"
+    },
+    {
+      "name": "list_reports",
+      "scope": "read:reports"
+    },
+    {
+      "name": "list_websites",
+      "scope": "read:visibility"
+    },
+    {
+      "name": "mark_answer_not_brand",
+      "scope": "write:scans"
+    },
+    {
+      "name": "refresh_content_ideas",
+      "scope": "write:content"
+    },
+    {
+      "name": "refresh_recommendations",
+      "scope": "write:recommendations"
+    },
+    {
+      "name": "remove_competitor",
+      "scope": "write:competitors"
+    },
+    {
+      "name": "remove_conversion_rule",
+      "scope": "write:traffic"
+    },
+    {
+      "name": "remove_product",
+      "scope": "write:products"
+    },
+    {
+      "name": "remove_topic",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "resolve_technical_issue",
+      "scope": "write:site_health"
+    },
+    {
+      "name": "retry_article",
+      "scope": "write:content"
+    },
+    {
+      "name": "retry_failed_scan_units",
+      "scope": "write:scans"
+    },
+    {
+      "name": "rewrite_article_section",
+      "scope": "write:content"
+    },
+    {
+      "name": "rewrite_prompt_for_journey",
+      "scope": "read:prompts"
+    },
+    {
+      "name": "run_conversation",
+      "scope": "write:scans"
+    },
+    {
+      "name": "run_crawlability_check",
+      "scope": "write:site_health"
+    },
+    {
+      "name": "run_site_health_scan",
+      "scope": "write:site_health"
+    },
+    {
+      "name": "save_article_draft",
+      "scope": "write:content"
+    },
+    {
+      "name": "save_article_to_cms",
+      "scope": "write:content"
+    },
+    {
+      "name": "set_monthly_report",
+      "scope": "write:reports"
+    },
+    {
+      "name": "suggest_journey_prompts",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "suggest_personas",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "track_persona",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "trigger_scan",
+      "scope": "write:scans"
+    },
+    {
+      "name": "update_article",
+      "scope": "write:content"
+    },
+    {
+      "name": "update_brand_brain",
+      "scope": "write:brand_brain"
+    },
+    {
+      "name": "update_brand_profile",
+      "scope": "write:brand_brain"
+    },
+    {
+      "name": "update_competitor",
+      "scope": "write:competitors"
+    },
+    {
+      "name": "update_content_automation",
+      "scope": "write:content"
+    },
+    {
+      "name": "update_content_idea",
+      "scope": "write:content"
+    },
+    {
+      "name": "update_conversation",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "update_insight_status",
+      "scope": "write:recommendations"
+    },
+    {
+      "name": "update_persona",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "update_prompt",
+      "scope": "write:prompts"
+    },
+    {
+      "name": "update_scan_schedule",
+      "scope": "write:scans"
+    },
+    {
+      "name": "write_article",
+      "scope": "write:content"
+    }
+  ]
+}
